@@ -1,4 +1,4 @@
-<img width="100%" alt="Fahmi, Full-Stack Developer dan Mahasiswa Teknik Informatika PENS" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:134e4a,100:0f766e&height=230&section=header&text=Fahmi&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Mahasiswa%20Teknik%20Informatika%20PENS&descAlignY=60&descSize=18&descColor=99f6e4" />
+<img width="100%" alt="Fahmi, Full-Stack Developer dan Mahasiswa Teknik Informatika PENS" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:134e4a,100:0f766e&height=230&section=header&text=Koalaruu&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Mahasiswa%20Teknik%20Informatika%20PENS&descAlignY=60&descSize=18&descColor=99f6e4" />
 
 <div align="center">
 
