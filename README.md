@@ -36,6 +36,7 @@ Asisten latihan wawancara adaptif yang dirancang *CPU-first*, dengan kebijakan d
 
 | Proyek | Ringkasan | Stack |
 |:--|:--|:--|
+| [**Manual PUBG Overlay**](https://github.com/koalaruu/manual-pubg-overlay) | Overlay OBS dan panel skor manual untuk turnamen PUBG Mobile, dengan poin otomatis, riwayat match, serta impor dan ekspor Excel | React 19, TypeScript, Fastify, Tailwind CSS |
 | [**Peminjaman Ruangan: Frontend**](https://github.com/koalaruu/2026-peminjaman-ruangan-frontend) | Antarmuka peminjaman ruangan kampus PENS dengan status *real-time* dan akses berbasis peran | React 19, TypeScript, Tailwind CSS |
 | [**Peminjaman Ruangan: Backend**](https://github.com/koalaruu/2026-peminjaman-ruangan-backend) | REST API untuk pencatatan, validasi, dan status peminjaman, lengkap dengan Swagger | ASP.NET Core (.NET 10), EF Core, SQLite |
 | [**My-Movies**](https://github.com/koalaruu/My-Movies) | Katalog film dari TMDB API dengan pencarian, detail, dan favorit lokal | Flutter, Dart, Provider |
