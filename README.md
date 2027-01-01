@@ -4,7 +4,7 @@
 
 <img alt="Web, mobile, backend API, dan AI terapan" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=14B8A6&center=true&vCenter=true&width=600&lines=Halo%2C+saya+Adryan+Fahmi+(HiFahmi);Teknik+Informatika+di+PENS+Surabaya;Web%2C+Mobile+%26+Backend+API;AI+terapan+yang+jalan+di+CPU" />
 
-<a href="https://koalaruu.it.student.pens.ac.id/"><img alt="Portofolio" src="https://img.shields.io/badge/Portofolio-Kunjungi-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://hifahmi.com/"><img alt="Portofolio" src="https://img.shields.io/badge/Portofolio-Kunjungi-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://github.com/koalaruu?tab=repositories"><img alt="Repositori" src="https://img.shields.io/badge/GitHub-Repositori-134e4a?style=for-the-badge&logo=github&logoColor=white" /></a>
 <img alt="Jumlah kunjungan profil" src="https://komarev.com/ghpvc/?username=koalaruu&color=14b8a6&style=for-the-badge&label=PROFILE+VIEWS" />
 
